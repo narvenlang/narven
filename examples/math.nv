@@ -1,0 +1,11 @@
+md math
+md sys
+
+function main():
+    a = 5
+    b = 0
+
+    println("Division test")
+    c = a / b
+
+main()

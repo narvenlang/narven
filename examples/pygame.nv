@@ -1,0 +1,39 @@
+# Import Pygame using Narven syntax
+md pygame
+md sys
+
+# Main function
+function main():
+    # Initialize Pygame
+    pygame.init()
+    
+    # Set up display
+    screen = pygame.display.set_mode((500, 300))
+    pygame.display.set_caption("Narven Pygame Text Example")
+    
+    # Set up font
+    font = pygame.font.SysFont(None, 48)
+    text_surface = font.render("Hello from Narven!", True, (255, 255, 255))
+    
+    # Main loop
+    running = True
+    while running:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                running = False
+        
+        # Fill background
+        screen.fill((0, 0, 0))
+        
+        # Draw text
+        screen.blit(text_surface, (50, 130))
+        
+        # Update display
+        pygame.display.flip()
+    
+    println("Exiting Pygame...")
+    pygame.quit()
+    sys.exit()
+
+# Call main function
+main()

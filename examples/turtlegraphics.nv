@@ -1,0 +1,26 @@
+md turtle
+
+function draw_spiral():
+    screen = turtle.Screen()
+    screen.bgcolor("black")
+    screen.title("Narven Spiral")
+
+    t = turtle.Turtle()
+    t.speed(0)
+    t.pensize(2)
+    t.color("cyan")
+
+    length = 5
+    angle = 20
+
+    # Draw the spiral
+    for i in range(100):
+        t.forward(length)
+        t.right(angle)
+        length += 2  # Increase length for spiral effect
+
+    println("Spiral complete! Click to exit.")
+    screen.exitonclick()
+
+# Run the function
+draw_spiral()
